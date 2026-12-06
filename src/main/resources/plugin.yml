@@ -1,0 +1,22 @@
+name: CozyFun
+version: 1.0.0
+main: com.enderdevelopment.plugin.Main
+api-version: "1.21"
+description: Fun and cozy extras - sit on stairs, cozy moments and building gifts.
+commands:
+  cozy:
+    description: Wrap yourself in a cozy moment with particles and warmth.
+    usage: /cozy
+  gift:
+    description: Receive a small cozy builder's gift kit.
+    usage: /gift
+permissions:
+  cozyfun.cozy:
+    description: Allows /cozy
+    default: true
+  cozyfun.gift:
+    description: Allows /gift
+    default: true
+  cozyfun.sit:
+    description: Allows sitting on stairs
+    default: true
